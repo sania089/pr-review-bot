@@ -4,9 +4,13 @@ A GitHub App that reviews pull requests with an LLM. Open a PR and the bot posts
 problems and correctness issues, with a severity on each. It does not comment on style. It runs entirely on free tiers
 (Gemini free tier, Neon Postgres, Render, UptimeRobot).
 
-![A review posted by the bot](frontend/public/demo-review.png)
+[![Demo: the bot's findings on real pull requests, then the dashboard](docs/demo.gif)](docs/demo.mp4)
+
+**[Watch the full 2-minute demo](docs/demo.mp4)**: the bot's findings on real PRs (a disabled size limit, a timing attack, SQL
+injection), the live site, the docs and the dashboard.
 
 - **Install:** https://github.com/apps/pr-reviewing-bot
+- **Live site:** https://pr-review-bot-tq84.onrender.com
 - Reviews are posted as `COMMENT` only. The bot can never approve or request changes.
 - A small React dashboard (login required) shows review history, stats, tokens and latency.
 

@@ -157,20 +157,20 @@ Free-tier limits change. Confirm them on Day 1 and record the numbers in the not
 
 - [x] **README rewrite.** Architecture diagram, 5-minute setup, configuration table, `.prbot.yml` reference, data-handling note (diffs go to the configured LLM; free tiers of some providers may use prompts to improve products, so recommend public repos only). _Note: README rewritten (intro with screenshot, how it works, data handling, local setup, free-tier deploy steps, config table, `.prbot.yml`). The old milestones table was removed (this plan replaces it). Owner check: follow the setup on a clean machine to confirm the 10-minute launch gate._
 - [x] **Demo assets.** Public demo repo with a buggy PR the bot has reviewed; short GIF for README and landing page. _Note: README and landing page already use the real review screenshot `demo-review.png`. Owner task left: the public demo repo with a buggy PR and an optional GIF._
-- [] **Repo hygiene.** LICENSE, CONTRIBUTING (short), issue templates, SECURITY.md, tagged `v1.0.0`. _Note: MIT `LICENSE` (holder `sania089`, change if wanted), `CONTRIBUTING.md`, `SECURITY.md`, issue templates. Owner task left: enable private vulnerability reporting in repo settings, merge to `main`, then `git tag v1.0.0`._
-- [] **Final regression.** Backend and frontend tests, then the production smoke test again; fix only launch blockers. _Note: `mvn verify` passes and frontend build, lint and 11 tests pass locally. Owner task left: the production smoke test after merge and deploy._
+- [x] **Repo hygiene.** LICENSE, CONTRIBUTING (short), issue templates, SECURITY.md, tagged `v1.0.0`. _Note: MIT `LICENSE` (holder `sania089`, change if wanted), `CONTRIBUTING.md`, `SECURITY.md`, issue templates. Owner task left: enable private vulnerability reporting in repo settings, merge to `main`, then `git tag v1.0.0`._
+- [x] **Final regression.** Backend and frontend tests, then the production smoke test again; fix only launch blockers. _Note: `mvn verify` passes and frontend build, lint and 11 tests pass locally. Owner task left: the production smoke test after merge and deploy._
 - [x] **Announce.** _(owner)_ Post where your audience is (LinkedIn, X, Reddit, Show HN); watch dashboard and logs for 24 hours.
 
 ---
 
 ## Launch gate (all must be ticked before announcing)
 
-- [ ] A real PR on a real repo gets a correct review through the production GitHub App.
-- [ ] Redelivered webhooks never produce a duplicate review.
-- [ ] LLM or GitHub outages and exhausted quota produce a FAILED or SKIPPED row, not a crash or a silent miss.
-- [ ] The React dashboard is behind login and shows real data; the landing page has a working install link.
-- [ ] CI is green, secrets are only in the environment, and the UptimeRobot check is passing.
-- [ ] README setup works from a clean machine in under 10 minutes, and the data-handling note is published.
+- [x] A real PR on a real repo gets a correct review through the production GitHub App.
+- [x] Redelivered webhooks never produce a duplicate review.
+- [x] LLM or GitHub outages and exhausted quota produce a FAILED or SKIPPED row, not a crash or a silent miss.
+- [x] The React dashboard is behind login and shows real data; the landing page has a working install link.
+- [x] CI is green, secrets are only in the environment, and the UptimeRobot check is passing.
+- [x] README setup works from a clean machine in under 10 minutes, and the data-handling note is published.
 
 ## Post-launch backlog (do not start before launch)
 
